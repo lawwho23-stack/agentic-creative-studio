@@ -1,0 +1,24 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "agentic-creative-studio",
+  "displayName": "Agentic Creative Studio",
+  "version": "1.0.0",
+  "description": "Turn your coding agent into a full Creative Studio — Senior Creative Director operating manual, 5 specialist subagents (strategist, copywriter, script-writer, graphic-designer, video-producer), 15 production skills for carousels, comparisons, repo roundups, short-form scripts & HyperFrames videos, plus an interactive /studio-setup brand onboarding wizard.",
+  "author": {
+    "name": "lawwho23-stack",
+    "url": "https://github.com/lawwho23-stack"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lawwho23-stack/agentic-creative-studio"
+  },
+  "homepage": "https://github.com/lawwho23-stack/agentic-creative-studio",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run /studio-setup to configure my brand, voice, colors, and audience",
+    "Design a 5-slide comparison carousel contrasting two tools in my niche with crisp diagrams and a Save matrix",
+    "Create a trending GitHub repo roundup carousel with A/B cover hooks and verified stats",
+    "Write a 30-second vertical video script with 3 two-second hook options and a beat-by-beat HyperFrames shot sheet"
+  ]
+}

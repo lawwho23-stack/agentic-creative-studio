@@ -1,0 +1,71 @@
+<template>
+  <style>
+    #root {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      font-family: "Noto Sans Myanmar", "Inter", system-ui, sans-serif;
+    }
+
+    /* Center-Seam Caption Pill: sits right on the 50/50 divider inside TikTok safe zones */
+    .seam-caption-wrap {
+      position: absolute;
+      top: 908px;
+      left: 120px;
+      width: 780px; /* stays inside left >= 120px, right <= 900px */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .seam-caption-pill {
+      background: #FFFFFF;
+      color: #0A0A0A;
+      border: 3px solid rgba(10, 10, 10, 0.08);
+      border-radius: 18px;
+      padding: 14px 28px;
+      font-size: 40px;
+      font-weight: 800;
+      line-height: 1.50; /* Myanmar diacritic safety */
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.34);
+    }
+
+    .kw {
+      color: #E11D2E;
+      font-family: "Inter", "Noto Sans Myanmar", sans-serif;
+      font-weight: 900;
+    }
+  </style>
+
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920" data-fps="30" data-duration="60">
+    <!-- Example Beat 1 (0.0s - 2.2s) -->
+    <div id="cap-01" class="clip seam-caption-wrap" data-start="0" data-duration="2.2">
+      <div class="seam-caption-pill">
+        <span class="kw">Coding Agent</span> ကို ဒီလိုသုံးပါ
+      </div>
+    </div>
+
+    <!-- Example Beat 2 (2.2s - 4.5s) -->
+    <div id="cap-02" class="clip seam-caption-wrap" data-start="2.2" data-duration="2.3">
+      <div class="seam-caption-pill">
+        မိတ်ဆွေရဲ့ <span class="kw">Workflow</span> မြန်သွားမယ်
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+    // Animate child pills (never tween display/visibility/autoAlpha on .clip itself)
+    document.querySelectorAll(".seam-caption-wrap").forEach((wrap) => {
+      const start = parseFloat(wrap.getAttribute("data-start") || "0");
+      const pill = wrap.querySelector(".seam-caption-pill");
+      if (pill) {
+        tl.fromTo(pill, { y: 10, opacity: 0 }, { y: 0, opacity: 1, duration: 0.14, ease: "power2.out" }, start);
+      }
+    });
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

@@ -1,0 +1,39 @@
+{
+  "sounds": [
+    {
+      "name": "paper-slide",
+      "want": "a crisp paper card sliding across a desk",
+      "sound": "slide/paper"
+    },
+    {
+      "name": "whoosh-fast",
+      "want": "a fast crisp transition whoosh",
+      "sound": "whoosh/fast"
+    },
+    {
+      "name": "whoosh-soft",
+      "want": "a soft airy transition whoosh",
+      "sound": "whoosh/sweep"
+    },
+    {
+      "name": "card-pop",
+      "want": "a short low soft thump when a card appears",
+      "sound": "thump/door"
+    },
+    {
+      "name": "key-tick",
+      "want": "a dry bright mechanical key tick",
+      "sound": "tick/key"
+    },
+    {
+      "name": "section-hit",
+      "want": "a clean title change swish into a low hit",
+      "sound": "title/bag"
+    },
+    {
+      "name": "cta-shutter",
+      "want": "a crisp camera shutter success sound",
+      "sound": "success/shutter"
+    }
+  ]
+}
