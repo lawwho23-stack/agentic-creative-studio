@@ -5,7 +5,6 @@ Apply whenever planning, scripting, designing, or editing vertical short-form vi
 ## 1. The 2-Second Hook Rule
 - Every short-form video MUST open with a scroll-stopping hook within **0:00–0:02** (6–10 spoken words max, zero throat-clearing).
 - Always pitch **3 distinct hook angles** (Contrarian, Receipt-First Proof, Concrete Stakes/Curiosity) before finalizing a script.
-- Every carousel Slide 1 MUST pass the **1-Second Test** (clear topic + benefit at a glance).
 
 ## 2. Three Content-Adaptive Video Modes
 1. **`simple`** *(Default for raw terminal/screen demos)*: Unzoomed `#000000` footage + high-contrast caption pills + brand opening hook & CTA cards + clean cuts. No zoom-in/out, no B-roll, no decorative HUD clutter.

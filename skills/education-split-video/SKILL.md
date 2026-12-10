@@ -33,7 +33,7 @@ Every beat in the video uses one of **3 shot states**:
 
 ## 2. 5-Stage Production Pipeline
 
-### Stage 1 — Script & Beat-Sheet Routing (`script-writer`)
+### Stage 1 — Script & Beat-Sheet Routing (`video-producer`)
 Write the 45–75s Myanmar+English spoken script (`scripts/YYYY-MM-DD-<slug>.md`) with a **Beat Table** tagging every 2.5–4.5s beat:
 - `Time` (e.g., `00:00–00:03`)
 - `Shot State` (`SPLIT_50_50` | `FULL_VISUAL` | `FULL_SPEAKER`)
@@ -54,7 +54,7 @@ Write the 45–75s Myanmar+English spoken script (`scripts/YYYY-MM-DD-<slug>.md`
 4. **Local SFX Kit (`earshot-sfx`):** Generate the episode's leveled SFX pack in one local CPU call via `.agents/skills/earshot-sfx/SKILL.md`:
    `earshot make --spec .agents/skills/earshot-sfx/presets/education-sfx-spec.json -o <project>/assets/sfx`
    (gives `paper-slide.wav`, `whoosh-fast.wav`, `whoosh-soft.wav`, `card-pop.wav`, `key-tick.wav`, `section-hit.wav`, `cta-shutter.wav` — align each `<audio>` clip on `cut_time - peak_s`).
-5. **Fonts:** Copy `NotoSansMyanmar-VF.ttf` (and/or `noto-sans-myanmar-my.woff2` + `noto-sans-myanmar-latin.woff2`) from `.agents/plugins/social-infographic-studio/skills/social-infographic-designer/resources/fonts/` into `<project>/assets/fonts/`.
+5. **Fonts:** Copy `NotoSansMyanmar-VF.ttf` (and/or `noto-sans-myanmar-my.woff2` + `noto-sans-myanmar-latin.woff2`) from your workspace fonts folder (e.g. `.agents/assets/fonts/`) into `<project>/assets/fonts/`.
 
 ### Stage 3 — HyperFrames Composition (`video-producer`)
 1. Always read `.agents/skills/hyperframes/SKILL.md` first to honor all 12 contract rules.
@@ -81,5 +81,4 @@ Run HyperFrames checks and visual frame inspection:
 
 ### Stage 5 — Render, Caption & Publish Queue
 - Render final 9:16 MP4 (`1080×1920`, 30fps) via HyperFrames.
-- Pair with TikTok + Facebook caption from `copywriter` → `copy/YYYY-MM-DD-<slug>.md`.
-- Upload clean publish-ready MP4 + `CAPTION.txt` to Google Drive per `.agents/drive-queue.md` when requested.
+- Deliver the final MP4 (plus a caption file if the user supplies one).

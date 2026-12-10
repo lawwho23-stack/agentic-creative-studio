@@ -28,7 +28,7 @@ Use this skill when producing **camera-free, high-retention investigative explai
 
 ## 2. 5-Stage Production Pipeline
 
-### Stage 1 — Investigative Script + ElevenLabs Copy (`script-writer`)
+### Stage 1 — Investigative Script + ElevenLabs Copy (`video-producer`)
 Write to `scripts/YYYY-MM-DD-<slug>.md` with:
 1. **3 Hook Options** (Observation Flip, Hidden Mechanism, Contrarian Receipt).
 2. **Clean ElevenLabs Voiceover Block** — short declarative sentences, deliberate pauses (`...`), natural spoken Myanmar Unicode + English tech terms, addressing viewers strictly as **`မိတ်ဆွေ`** (never `မင်း`).
@@ -55,5 +55,5 @@ Write to `scripts/YYYY-MM-DD-<slug>.md` with:
 - Keep all `<audio>` tags with unique `id`s and zero `crossorigin`.
 - Run `npx hyperframes check --json` + `npx hyperframes snapshot --review` and inspect frames with `read_file` for Burmese diacritic safety (`line-height >= 1.44`), TikTok safe zones, and highlight legibility.
 
-### Stage 5 — Render & Caption (`copywriter`)
+### Stage 5 — Render & Caption (`video-producer`)
 - Render 9:16 MP4 (`1080×1920`, 30fps) + write TikTok/FB caption (`copy/YYYY-MM-DD-<slug>.md`).
