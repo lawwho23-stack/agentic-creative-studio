@@ -1,6 +1,6 @@
 # Visual Brand Guidelines — {{CREATOR_NAME}} (`{{PRIMARY_HANDLE}}`)
 
-> Shared visual identity automatically read by `graphic-designer`, `video-producer`, `social-infographic-designer`, and `compare_graphic`. Run `/studio-setup` to personalize all `{{PLACEHOLDER}}` tokens, or edit this file directly.
+> Shared visual identity automatically read by `video-producer` and the video skills. Run `/studio-setup` to personalize all `{{PLACEHOLDER}}` tokens, or edit this file directly.
 
 ---
 
@@ -50,7 +50,7 @@
 
 ## 4. Typography
 
-- **Primary Display & Body Font**: `{{PRIMARY_FONT}}` *(default: `"Inter", system-ui, sans-serif`; for Myanmar Unicode, bundled `NotoSansMyanmar-VF.ttf` is included in `skills/social-infographic-designer/resources/fonts/`)*
+- **Primary Display & Body Font**: `{{PRIMARY_FONT}}` *(default: `"Inter", system-ui, sans-serif`; for Myanmar Unicode, bundled `NotoSansMyanmar-VF.ttf` can be copied into `.agents/assets/fonts/`)*
 - **Code / Terminal Font**: `"SF Mono", Menlo, ui-monospace, monospace`
 - **Sizing & Diacritic Safety**:
   - **Carousel Headlines**: `72px–100px`, `font-weight: 900`, `line-height: 1.25–1.50` *(keep `>= 1.44` for non-Latin scripts with stacked diacritics)*

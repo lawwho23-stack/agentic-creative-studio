@@ -12,7 +12,6 @@ description: >-
 Use this skill whenever a user installs `agentic-creative-studio` for the first time, says "set up my brand / creative studio", or wants to update their brand identity, voice, language, or visual assets.
 
 ## Goal
-Turn the generic plugin templates into a fully personalized Creative Studio workspace (`.agents/brand.md`, `.agents/product-marketing.md`, `.agents/rules/content-style.md`, `.agents/rules/short-form-standards.md`, `.agents/drive-queue.md`, `AGENTS.md`, `GEMINI.md`) with zero `{{PLACEHOLDER}}` tokens remaining.
 
 ---
 
@@ -33,7 +32,7 @@ Ask the user for the following (offer sensible defaults so they can skip anythin
    - Primary language(s) (e.g., `English`, `Bilingual Myanmar Unicode + English`, `Spanish + English`)
    - Tone & vibe (default: *hands-on builder talking peer-to-peer — calm, direct, practical, zero hype*)
    - Audience address / pronoun rule (e.g., `"you"`, or a specific respectful pronoun in your language)
-   - Optional: paste 1–2 paragraphs or a past post/transcript of your real writing so `script-writer` and `copywriter` can mirror your exact cadence.
+   - Optional: paste 1–2 paragraphs or a past post/transcript of your real writing so `video-producer` can mirror your exact cadence.
 4. **Visual Brand Identity & Assets**
    - Palette choice:
      - **Option A (Recommended Default)**: *Simple Editorial Red & White* (`#FFFFFF` / `#EFEAE4` paper, `#0A0A0A` ink, `#E11D2E` red accent)
@@ -41,8 +40,7 @@ Ask the user for the following (offer sensible defaults so they can skip anythin
    - Primary font (default: `Inter` for Latin, `Noto Sans Myanmar` bundled for Myanmar Unicode, or any local/Google font)
    - Optional brand assets: Ask if they have a logo, avatar/headshot, or custom fonts to copy into `.agents/assets/`.
 5. **Optional Extras**
-   - Do you want to configure a cloud publish queue (e.g., Google Drive folder ID)? *(optional)*
-   - Do you want to install the optional upstream skills (HyperFrames, MarketingSkills, Baoyu Diagrams, Anthropic Design) via `scripts/install-upstream-skills.sh`?
+   - Do you want to install the optional upstream skills (HyperFrames) via `scripts/install-upstream-skills.sh`?
 
 ---
 
@@ -50,26 +48,22 @@ Ask the user for the following (offer sensible defaults so they can skip anythin
 
 1. Create the standard workspace directories if they don't exist:
    ```bash
-   mkdir -p campaigns copy/lead-magnets scripts graphics videos ref .agents/rules .agents/assets
+   mkdir -p videos ref .agents/rules .agents/assets
    ```
 2. Copy the templates from this plugin's `templates/` and `rules/` directories into the workspace:
    - `templates/brand.md` → `.agents/brand.md`
-   - `templates/product-marketing.md` → `.agents/product-marketing.md`
-   - `templates/drive-queue.md` → `.agents/drive-queue.md`
    - `rules/content-style.md` → `.agents/rules/content-style.md`
    - `rules/short-form-standards.md` → `.agents/rules/short-form-standards.md`
-   - `rules/copy-housekeeping.md` → `.agents/rules/copy-housekeeping.md`
    - `templates/AGENTS.md` → `AGENTS.md`
    - `templates/GEMINI.md` → `GEMINI.md`
    - `.env.example` → `.env.example` (if not already present)
 3. Replace every `{{PLACEHOLDER}}` token across the newly created workspace files with the user's real answers.
-4. If the user provided a **custom brand accent hex** (instead of `#E11D2E`), write a small `.agents/brand-overrides.css` file overriding `--red`, `--accent`, `--accent-dark`, and `--accent-tint` so every carousel and graphic automatically uses their brand color without modifying plugin source files.
+4. If the user provided a **custom brand accent hex** (instead of `#E11D2E`), write a small `.agents/brand-overrides.css` file overriding `--red`, `--accent`, `--accent-dark`, and `--accent-tint` so every video automatically uses their brand color without modifying plugin source files.
 5. If the user provided logo/avatar/voice-sample files, copy them to `.agents/assets/` and reference their paths inside `.agents/brand.md` and `.agents/rules/content-style.md`.
 
 ---
 
 ## Step 3 — Verify & Hand Off
 
-1. Confirm zero `{{...}}` placeholders remain in `.agents/brand.md`, `.agents/product-marketing.md`, and `.agents/rules/content-style.md`.
-2. Summarize the configured studio in 5 short bullet points (Creator, Niche, Language/Voice, Visual Palette, Funnel).
-3. Suggest the **first concrete post** to test the setup right away (e.g., *"Want to test your new studio by creating a 5-slide comparison carousel or a 30-second vertical script on your top topic?"*).
+2. Summarize the configured studio in 5 short bullet points (Creator, Platforms, Language/Voice, Visual Palette, Video Mode).
+3. Suggest a first test video (e.g. a 45-second split-screen education clip).

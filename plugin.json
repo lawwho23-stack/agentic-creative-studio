@@ -3,7 +3,7 @@
   "name": "agentic-creative-studio",
   "displayName": "Agentic Creative Studio",
   "version": "1.0.0",
-  "description": "Turn your coding agent into a full Creative Studio — Senior Creative Director operating manual, 5 specialist subagents (strategist, copywriter, script-writer, graphic-designer, video-producer), 14 production skills for carousels, comparisons, short-form scripts & HyperFrames videos, plus an interactive /studio-setup brand onboarding wizard.",
+  "description": "Turn your coding agent into a Video Studio — operating manual, the video-producer subagent and 7 video production skills (split-screen education, voiceover documentary, collage B-roll, one-take motion, Swiss motion, Clawd animation, SFX) on HyperFrames, plus an interactive /studio-setup brand onboarding wizard.",
   "author": {
     "name": "lawwho23-stack",
     "url": "https://github.com/lawwho23-stack"
@@ -17,7 +17,7 @@
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Run /studio-setup to configure my brand, voice, colors, and audience",
-    "Design a 5-slide comparison carousel contrasting two tools in my niche with crisp diagrams and a Save matrix",
-    "Write a 30-second vertical video script with 3 two-second hook options and a beat-by-beat HyperFrames shot sheet"
+    "Build a 45-second 50/50 split-screen education video from my talking-head clip with captions and SFX",
+    "Make a faceless voiceover documentary short with highlighted evidence screenshots and active-word captions"
   ]
 }
