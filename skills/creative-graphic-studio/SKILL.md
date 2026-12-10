@@ -6,7 +6,7 @@ description: >-
   Facebook infographic albums, Coding Agent & Agentic AI primitive comparisons
   (Subagents, Skills, Hooks, MCP), terminal proof cards, SOP checklists, and
   architecture diagrams. Use when choosing the right visual approach
-  (compare_graphic vs repo-roundup-graphic vs social-infographic-studio vs baoyu-diagram) and producing
+  (compare_graphic vs social-infographic-studio vs baoyu-diagram) and producing
   consistent graphics.
 ---
 
@@ -25,7 +25,6 @@ Decide the cleanest visual workflow for **Agentic AI & Coding Agent** graphic de
 | Deliverable | Best Tooling Pipeline | Why |
 | :--- | :--- | :--- |
 | **Technical Updates, Deep-Dives, Cost Breakdowns & High-Craft Explainers *(Flagship Upgraded Style)*** | **`social-infographic-studio` (`editorial-paper.css`)** + `ref/images/2026-12-06-warm-editorial-paper-bookend-ref.md` | Dark Obsidian Bookend Cover & CTA (`#0D0D0F`) framing calm Warm Editorial Paper (`#EFEAE4`) flat hairline cards, sharp `#111111` headline blocks, cited quote cards, red-circle gotcha spotlights, and minimal dark terminals. |
-| **Trending GitHub Repo Roundups** (*Weekly 5–6 viral Agentic AI / Coding Agent / Dev Tool repos with verified stars, README screenshots & install commands*) | **`repo-roundup-graphic` skill** (`repo-roundup.css` + A/B Slide 1 covers: `ref/creator-assets/creator-character.jpg` vs Stoic Marble Thinker + dual Slide 8 TikTok & Facebook CTAs) | Dark editorial `#0A0B0D` Red & White cards with live-verified GitHub metadata, real UI screenshots, copyable install bars, and platform-matched closing CTAs. |
 | **Coding Agent & Agentic AI Tool/Concept Comparisons** (*Claude Code vs Cursor vs Codex*, *Subagent vs Skill vs Hook*, *MCP vs CLI*, *Copy-Paste ✕ vs Agentic Loop ✓*) | **`compare_graphic` skill** (`compare.css` or `editorial-paper.css` + verified offline SVG icons + `render-infographic.sh` at `4:5` or `9:16`) | Character-free dashed-crosshair `✕ vs ✓` layouts, 3-Tier Ladders, 1v1 spec bars, `WHY IT WINS` engineering boxes, and Save-ready Summary Matrices. |
 | **Multi-Tip Playbooks, Before/After & SOP Checklists** | **`social-infographic-studio` plugin** (`social-infographic-designer` + `mode-r.css` + `render-infographic.sh`) | 100% crisp `Noto Sans Myanmar` Unicode text, tilted mini-UI cards, curved red arrows, and structured checklists. |
 | **Complex Multi-Agent / System Architecture Diagrams** (*Orchestrator → Subagents*, *Hook Event Pipeline*, *MCP Client-Server Topology*) | **`baoyu-diagram` + `social-infographic-studio`** | Crisp vector connectors and clean outlined boxes in light/dark themes. |

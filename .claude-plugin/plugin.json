@@ -1,7 +1,7 @@
 {
   "name": "agentic-creative-studio",
   "version": "1.0.0",
-  "description": "Turn your coding agent into a full Creative Studio with 5 specialist subagents, 15 content/graphic/video production skills, and an interactive /studio-setup brand onboarding wizard.",
+  "description": "Turn your coding agent into a full Creative Studio with 5 specialist subagents, 14 content/graphic/video production skills, and an interactive /studio-setup brand onboarding wizard.",
   "author": {
     "name": "lawwho23-stack",
     "url": "https://github.com/lawwho23-stack"

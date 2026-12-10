@@ -37,7 +37,7 @@
 
 | Pillar | % Mix | Primary Formats & Skills | Goal |
 | :--- | :---: | :--- | :--- |
-| **1. Comparisons & Curated Roundups** | 40% | Character-free `✕ vs ✓` Swaps, Showdowns (`compare_graphic`) & Trending GitHub Repo Roundups (`repo-roundup-graphic`) | High Saves, Shares & Debates (TOF) |
+| **1. Comparisons & Head-to-Head Breakdowns** | 40% | Character-free `✕ vs ✓` Swaps, Showdowns & 3-Tier Ladders (`compare_graphic`) | High Saves, Shares & Debates (TOF) |
 | **2. Visual Architecture & Playbooks** | 35% | 4–7 Slide Graphic Explainers (`social-infographic-designer` + `baoyu-diagram`) | Authority & Bookmarks (TOF → MOF) |
 | **3. Live Demos, Education & Proof Videos** | 15% | 30–60s Vertical Videos (`HyperFrames`, `education-split-video`, `vo-documentary-video`, `onetake-motion`) | Proof of Real Skill & Trust (MOF) |
 | **4. Offers, Products & Behind-the-Scenes** | 10% | Minimalist Offer / System Breakdown + `{{DM_FUNNEL}}` CTA | Signups & Inquiries (BOF) |

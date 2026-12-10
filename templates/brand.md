@@ -1,6 +1,6 @@
 # Visual Brand Guidelines — {{CREATOR_NAME}} (`{{PRIMARY_HANDLE}}`)
 
-> Shared visual identity automatically read by `graphic-designer`, `video-producer`, `social-infographic-designer`, `compare_graphic`, and `repo-roundup-graphic`. Run `/studio-setup` to personalize all `{{PLACEHOLDER}}` tokens, or edit this file directly.
+> Shared visual identity automatically read by `graphic-designer`, `video-producer`, `social-infographic-designer`, and `compare_graphic`. Run `/studio-setup` to personalize all `{{PLACEHOLDER}}` tokens, or edit this file directly.
 
 ---
 

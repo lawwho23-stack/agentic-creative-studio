@@ -1,6 +1,6 @@
 # Agentic Creative Studio
 
-Turn your coding agent (**Antigravity**, **Claude Code**, **Codex**, **Cursor**, or **OpenCode**) into a complete, self-contained **Creative & Marketing Studio** — built for engineers, indie founders, and technical creators who want to ship high-craft social carousels, tool comparisons, repo roundups, copy, scripts, and vertical videos without becoming full-time designers.
+Turn your coding agent (**Antigravity**, **Claude Code**, **Codex**, **Cursor**, or **OpenCode**) into a complete, self-contained **Creative & Marketing Studio** — built for engineers, indie founders, and technical creators who want to ship high-craft social carousels, tool comparisons, copy, scripts, and vertical videos without becoming full-time designers.
 
 > **Bring your own brand, voice, language, and assets.** Zero creator lock-in — run `/studio-setup` after installing to personalize your handles, color palette, typography, audience, and tone in 2 minutes.
 
@@ -19,16 +19,15 @@ Turn your coding agent (**Antigravity**, **Claude Code**, **Codex**, **Cursor**,
 | **`marketing-strategist`** | Weekly content calendars, growth plans, launch campaigns, lead funnels | `campaigns/` |
 | **`copywriter`** | Scroll-stopping captions, social posts, ad hooks, DM conversion scripts | `copy/` |
 | **`script-writer`** | 2-second hook options, humanized short-form scripts, HyperFrames beat sheets | `scripts/` |
-| **`graphic-designer`** | HTML/CSS-rendered 4:5 & 9:16 carousels, comparison decks, repo roundups | `graphics/` |
+| **`graphic-designer`** | HTML/CSS-rendered 4:5 & 9:16 carousels, comparison decks, infographics | `graphics/` |
 | **`video-producer`** | Content-adaptive 9:16 video editing (`simple` / `specialized` / `motion`) via HyperFrames | `videos/` |
 
-### 3. Fifteen Production Skills (`skills/`)
+### 3. Fourteen Production Skills (`skills/`)
 - **Onboarding**
   - `studio-setup` — Interactive 5-question wizard that generates your `.agents/brand.md`, `.agents/product-marketing.md`, voice/language rules, and workspace folders.
 - **Infographics & Carousels (Offline Chrome PNG Rendering)**
   - `social-infographic-designer` — Editorial Red & White + Warm Editorial Paper CSS systems, bundled Unicode fonts, and `render-infographic.sh` (`1080×1350`, `1080×1920`, `1080×1080`).
   - `compare_graphic` — Character-free `✕ vs ✓` crosshair comparisons, 3-Tier Progression Ladders, and rotating CTA slides.
-  - `repo-roundup-graphic` — Trending GitHub repository showcase carousels with A/B Slide 1 covers, verified stars/licenses, and copyable install commands.
   - `creative-graphic-studio` — Visual mode router & layout variety orchestrator.
 - **Strategy, Copy & Scripts**
   - `creative-workflow-coach` — Beginner-friendly marketing & weekly rhythm coach for builders.
@@ -102,7 +101,7 @@ agentic-creative-studio/
 ├── .claude-plugin/plugin.json      # Claude Code plugin manifest
 ├── rules/                          # Operating manual & customizable style/production rules
 ├── agents/                         # 5 specialist subagents
-├── skills/                         # 15 core skills (including /studio-setup)
+├── skills/                         # 14 core skills (including /studio-setup)
 ├── templates/                      # Starter brand, marketing, and workspace config templates
 ├── scripts/
 │   ├── init-workspace.sh           # Scaffold a fresh creator workspace

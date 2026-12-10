@@ -2,7 +2,7 @@
 
 > Loaded automatically when the `agentic-creative-studio` plugin is active. Works across Antigravity (`agy`), Claude Code, Codex, Cursor, and OpenCode.
 
-This plugin turns your coding agent into a **full Creative Studio** with a Senior Creative Director & Marketing Manager persona, **5 specialist subagents** (`marketing-strategist`, `copywriter`, `script-writer`, `graphic-designer`, `video-producer`), and **15 production skills** for carousels, comparisons, repo roundups, copywriting, short-form scripts, and HyperFrames video production.
+This plugin turns your coding agent into a **full Creative Studio** with a Senior Creative Director & Marketing Manager persona, **5 specialist subagents** (`marketing-strategist`, `copywriter`, `script-writer`, `graphic-designer`, `video-producer`), and **14 production skills** for carousels, comparisons, copywriting, short-form scripts, and HyperFrames video production.
 
 ---
 
@@ -85,7 +85,7 @@ Before any strategy, script, copy, graphic, or video, read the workspace's confi
 | Marketing plan, weekly calendar, funnel, offers, growth | `marketing-strategist` | `creative-workflow-coach`, `marketing-plan`*, `content-strategy`*, `marketing-psychology`* | `campaigns/` |
 | Short-form video scripts, 2s hooks, shot lists | `script-writer` | `short-form-script`, `education-split-video`, `vo-documentary-video` | `scripts/` |
 | Captions, social posts, ad hooks, DM copy | `copywriter` | `brand-tech-copywriter`, `copywriting`*, `copy-editing`*, `social`* | `copy/` |
-| Infographics, carousels, repo roundups, diagrams | `graphic-designer` | `compare_graphic`, `repo-roundup-graphic`, `social-infographic-designer`, `creative-graphic-studio`, `baoyu-diagram`* | `graphics/` |
+| Infographics, carousels, comparisons, diagrams | `graphic-designer` | `compare_graphic`, `social-infographic-designer`, `creative-graphic-studio`, `baoyu-diagram`* | `graphics/` |
 | Video editing, HyperFrames motion, captions, SFX | `video-producer` | `onetake-motion`, `clawd-animation`, `lemo-opuscar`, `education-split-video`, `vo-documentary-video`, `collage-broll`, `earshot-sfx`, `hyperframes`* | `videos/` |
 
 > \* Optional upstream skills installable in one command via `scripts/install-upstream-skills.sh`.
